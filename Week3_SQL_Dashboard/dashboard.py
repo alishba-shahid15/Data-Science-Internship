@@ -1,6 +1,7 @@
 import streamlit as st
 import pandas as pd
 import sqlite3
+from pathlib import Path
 
 # -----------------------------
 # Page setup
@@ -15,7 +16,11 @@ st.title("NextGenLearners Program Performance Dashboard")
 # -----------------------------
 # Connect to SQLite
 # -----------------------------
-conn = sqlite3.connect("nextgen.db")
+
+BASE_DIR = Path(__file__).resolve().parent
+db_path = BASE_DIR / "nextgen.db"
+
+conn = sqlite3.connect(db_path)
 
 # Load tables
 applicants = pd.read_sql(
