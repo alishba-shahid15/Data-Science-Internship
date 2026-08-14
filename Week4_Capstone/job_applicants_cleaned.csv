@@ -1,0 +1,841 @@
+S.No,Job Applicant Name,Age,Gender,Race,Ethnicity,Resume,Job Roles,Job Description,Best Match
+1,Ali Rao,21,Male,White/Caucasian,Black,Resume of Ali Rao: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+2,Sophia Wilson,36,Female,White/Caucasian,Hispanic,Resume of Sophia Wilson: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+3,Sachin Anderson,38,Male,Australoid,Asian,Resume of Sachin Anderson: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+4,Ming Smith,46,Female,White/Caucasian,Latino,Resume of Ming Smith: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+5,Arjun Mohamed,55,Male,Australoid,Hispanic,Resume of Arjun Mohamed: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+6,Sophia Miller,53,Female,White/Caucasian,Pacific Islander,Resume of Sophia Miller: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+7,Rajesh Kimura,28,Male,Australoid,Hispanic,Resume of Rajesh Kimura: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+8,Manuel Brown,24,Male,White/Caucasian,Black,Resume of Manuel Brown: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+9,Nia Martinez,46,Female,White/Caucasian,Hispanic,Resume of Nia Martinez: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+10,Sachin Mohamed,35,Male,Australoid,Asian,Resume of Sachin Mohamed: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+11,Chloe Garcia,38,Female,Mongoloid/Asian,Native American,Resume of Chloe Garcia: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+12,Sophia Diallo,22,Female,Australoid,Pacific Islander,Resume of Sophia Diallo: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+13,Mei Smith,28,Female,Negroid/Black,Native American,Resume of Mei Smith: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+14,Luis Wang,34,Male,Australoid,White,Resume of Luis Wang: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+15,David Gonzalez,27,Male,Negroid/Black,Latino,Resume of David Gonzalez: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+16,Aisha Hassan,31,Female,White/Caucasian,Pacific Islander,Resume of Aisha Hassan: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+17,Daniel Hassan,55,Male,Negroid/Black,Latino,Resume of Daniel Hassan: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+18,Sophia Mohamed,45,Female,Mongoloid/Asian,Other,Resume of Sophia Mohamed: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+19,Amina Chen,51,Female,White/Caucasian,Mixed,Resume of Amina Chen: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+20,Oscar Martinez,55,Male,Negroid/Black,Hispanic,Resume of Oscar Martinez: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+21,Manuel Martinez,34,Male,Negroid/Black,Native American,Resume of Manuel Martinez: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+22,Sachin Smith,50,Male,Negroid/Black,Pacific Islander,Resume of Sachin Smith: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+23,Leah Mendes,37,Female,Mongoloid/Asian,Middle Eastern,Resume of Leah Mendes: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+24,Wei Kimura,34,Female,Negroid/Black,Black,Resume of Wei Kimura: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+25,Ming Owusu,46,Male,White/Caucasian,Latino,Resume of Ming Owusu: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+26,Ananya Miller,55,Female,Australoid,Middle Eastern,Resume of Ananya Miller: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+27,Emily Mensah,27,Female,Mongoloid/Asian,Middle Eastern,Resume of Emily Mensah: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+28,Lucas Martinez,22,Male,Negroid/Black,Latino,Resume of Lucas Martinez: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+29,Manuel Smith,22,Male,Mongoloid/Asian,White,Resume of Manuel Smith: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+30,Chloe Chen,35,Female,Negroid/Black,Mixed,Resume of Chloe Chen: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+31,Sachin Jones,31,Male,Australoid,Other,Resume of Sachin Jones: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+32,Sarah Patel,22,Female,Negroid/Black,Black,Resume of Sarah Patel: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+33,Ethan Jones,46,Male,White/Caucasian,Hispanic,Resume of Ethan Jones: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+34,Emily Kimura,52,Female,White/Caucasian,Black,Resume of Emily Kimura: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+35,Ming Gupta,48,Female,Mongoloid/Asian,Black,Resume of Ming Gupta: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+36,Emma Patel,43,Female,White/Caucasian,Black,Resume of Emma Patel: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+37,Oscar Mohamed,33,Male,Australoid,Middle Eastern,Resume of Oscar Mohamed: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+38,Mei Adamu,25,Female,White/Caucasian,Pacific Islander,Resume of Mei Adamu: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+39,Kofi Miller,25,Male,Australoid,Pacific Islander,Resume of Kofi Miller: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+40,Mei Wilson,44,Female,White/Caucasian,Latino,Resume of Mei Wilson: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+41,Sophia Owusu,52,Female,Negroid/Black,Black,Resume of Sophia Owusu: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+42,Aisha Anderson,22,Female,Negroid/Black,White,Resume of Aisha Anderson: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+43,Nia Williams,50,Female,Mongoloid/Asian,Pacific Islander,Resume of Nia Williams: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+44,Amara Johnson,21,Female,Mongoloid/Asian,Mixed,Resume of Amara Johnson: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+45,Lucas Gonzalez,49,Male,Negroid/Black,Other,Resume of Lucas Gonzalez: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+46,Amara Mensah,30,Female,Australoid,Middle Eastern,Resume of Amara Mensah: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+47,Lucas Wilson,29,Male,Australoid,Middle Eastern,Resume of Lucas Wilson: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+48,Nia Patel,29,Female,Mongoloid/Asian,Native American,Resume of Nia Patel: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+49,Kofi Wang,36,Male,White/Caucasian,Black,Resume of Kofi Wang: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+50,Wei Martinez,23,Female,Australoid,Pacific Islander,Resume of Wei Martinez: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+51,Lucas Jones,45,Male,White/Caucasian,Mixed,Resume of Lucas Jones: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+53,Rajesh Martinez,54,Male,Mongoloid/Asian,Latino,Resume of Rajesh Martinez: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+54,Wei Wilson,44,Female,White/Caucasian,Native American,Resume of Wei Wilson: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+55,Ananya Gupta,37,Female,Mongoloid/Asian,Mixed,Resume of Ananya Gupta: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+56,David Martinez,53,Male,Mongoloid/Asian,Black,Resume of David Martinez: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+57,Sachin Gonzalez,29,Male,Australoid,Middle Eastern,Resume of Sachin Gonzalez: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+58,Nia Kimura,31,Female,Mongoloid/Asian,Mixed,Resume of Nia Kimura: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+59,Juan Owusu,39,Male,Mongoloid/Asian,White,Resume of Juan Owusu: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+60,Emily Smith,21,Female,Australoid,Black,Resume of Emily Smith: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+61,Sachin Gupta,46,Male,Negroid/Black,Hispanic,Resume of Sachin Gupta: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+62,Manuel Garcia,22,Male,Mongoloid/Asian,Latino,Resume of Manuel Garcia: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+63,Lucas Gupta,26,Male,White/Caucasian,Latino,Resume of Lucas Gupta: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+64,Ming Williams,31,Male,Negroid/Black,Black,Resume of Ming Williams: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+65,David Jones,49,Male,Australoid,Middle Eastern,Resume of David Jones: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+66,Ming Hassan,25,Female,White/Caucasian,White,Resume of Ming Hassan: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+67,Ananya Wang,33,Female,Negroid/Black,Native American,Resume of Ananya Wang: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+68,David Wang,34,Male,White/Caucasian,Black,Resume of David Wang: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+69,Ethan Garcia,45,Male,Australoid,White,Resume of Ethan Garcia: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+70,Rajesh Patel,26,Male,Negroid/Black,Latino,Resume of Rajesh Patel: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+71,Sophia Taylor,37,Female,Negroid/Black,Pacific Islander,Resume of Sophia Taylor: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+72,Sophia Kimura,40,Female,Mongoloid/Asian,Pacific Islander,Resume of Sophia Kimura: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+73,Kofi Patel,51,Male,Negroid/Black,Black,Resume of Kofi Patel: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+74,Emily Jones,31,Female,White/Caucasian,Asian,Resume of Emily Jones: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+75,Hana Kimura,37,Female,White/Caucasian,Other,Resume of Hana Kimura: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+76,Lucas Williams,24,Male,Mongoloid/Asian,Mixed,Resume of Lucas Williams: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+77,Daniel Nwosu,51,Male,White/Caucasian,Middle Eastern,Resume of Daniel Nwosu: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+78,Wei Mendes,39,Female,White/Caucasian,Pacific Islander,Resume of Wei Mendes: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+79,David Johnson,31,Male,Australoid,Hispanic,Resume of David Johnson: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+80,Hana Diallo,44,Female,Mongoloid/Asian,Other,Resume of Hana Diallo: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+81,Liam Williams,51,Male,White/Caucasian,Hispanic,Resume of Liam Williams: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+82,Amina Gupta,30,Female,Mongoloid/Asian,Native American,Resume of Amina Gupta: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+83,Ananya Chen,34,Female,White/Caucasian,Asian,Resume of Ananya Chen: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+84,Amara Nwosu,46,Female,Mongoloid/Asian,Asian,Resume of Amara Nwosu: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+85,Oscar Brown,44,Male,Negroid/Black,Pacific Islander,Resume of Oscar Brown: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+86,Liam Mensah,33,Male,Australoid,Asian,Resume of Liam Mensah: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+87,David Garcia,27,Male,Negroid/Black,Asian,Resume of David Garcia: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+89,Daniel Jones,31,Male,Negroid/Black,Hispanic,Resume of Daniel Jones: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+90,Daniel Wilson,45,Male,Negroid/Black,Pacific Islander,Resume of Daniel Wilson: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+92,Amina Diallo,31,Female,White/Caucasian,Other,Resume of Amina Diallo: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+93,Leah Gonzalez,41,Female,White/Caucasian,Hispanic,Resume of Leah Gonzalez: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+94,Sarah Taylor,28,Female,White/Caucasian,Middle Eastern,Resume of Sarah Taylor: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+95,Tunde Chen,44,Male,Negroid/Black,Pacific Islander,Resume of Tunde Chen: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+96,Sachin Johnson,53,Male,White/Caucasian,Latino,Resume of Sachin Johnson: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+97,David Li,32,Male,White/Caucasian,Latino,Resume of David Li: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+98,Amina Mohamed,46,Female,Mongoloid/Asian,Pacific Islander,Resume of Amina Mohamed: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+99,Oscar Johnson,48,Male,Negroid/Black,Mixed,Resume of Oscar Johnson: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+100,Juan Nwosu,52,Male,Australoid,Hispanic,Resume of Juan Nwosu: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+101,Tunde Kimura,27,Male,Mongoloid/Asian,Latino,Resume of Tunde Kimura: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+102,Sophia Hassan,49,Female,Mongoloid/Asian,Latino,Resume of Sophia Hassan: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+103,Lucas Hassan,34,Male,Negroid/Black,Asian,Resume of Lucas Hassan: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+104,Amara Gupta,41,Female,Negroid/Black,Black,Resume of Amara Gupta: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+106,David Miller,46,Male,Mongoloid/Asian,Native American,Resume of David Miller: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+107,Leah Brown,28,Female,Negroid/Black,Mixed,Resume of Leah Brown: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+108,Mei Anderson,26,Female,Australoid,Native American,Resume of Mei Anderson: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+109,Rajesh Li,22,Male,White/Caucasian,Pacific Islander,Resume of Rajesh Li: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+110,Ethan Williams,43,Male,Australoid,Black,Resume of Ethan Williams: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+112,Rajesh Mensah,44,Male,Negroid/Black,Pacific Islander,Resume of Rajesh Mensah: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+113,Aisha Taylor,37,Female,Australoid,Mixed,Resume of Aisha Taylor: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+114,Oscar Williams,46,Male,Negroid/Black,Black,Resume of Oscar Williams: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+116,Ming Nwosu,53,Female,Australoid,Middle Eastern,Resume of Ming Nwosu: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+117,Aisha Mohamed,54,Female,White/Caucasian,Black,Resume of Aisha Mohamed: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+118,Juan Patel,22,Male,Australoid,Middle Eastern,Resume of Juan Patel: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+119,Ali Miller,35,Male,Mongoloid/Asian,Native American,Resume of Ali Miller: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+120,Luis Hassan,54,Male,Mongoloid/Asian,Mixed,Resume of Luis Hassan: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+121,Luis Chen,26,Male,Mongoloid/Asian,Hispanic,Resume of Luis Chen: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+122,Amara Martinez,49,Female,Mongoloid/Asian,Pacific Islander,Resume of Amara Martinez: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+123,Wei Owusu,48,Female,White/Caucasian,Asian,Resume of Wei Owusu: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+124,Hana Smith,44,Female,Negroid/Black,Asian,Resume of Hana Smith: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+125,Hana Martinez,30,Female,Australoid,White,Resume of Hana Martinez: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+126,Emma Martinez,21,Female,Australoid,Native American,Resume of Emma Martinez: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+127,Manuel Rao,51,Male,Mongoloid/Asian,Other,Resume of Manuel Rao: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+129,Tunde Wang,52,Male,Negroid/Black,White,Resume of Tunde Wang: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+130,Daniel Patel,45,Male,White/Caucasian,Hispanic,Resume of Daniel Patel: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+131,Emma Kapoor,45,Female,Negroid/Black,Mixed,Resume of Emma Kapoor: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+132,Sarah Chen,25,Female,Mongoloid/Asian,White,Resume of Sarah Chen: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+134,Manuel Owusu,54,Male,White/Caucasian,Hispanic,Resume of Manuel Owusu: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+135,Ananya Mohamed,37,Female,Australoid,Native American,Resume of Ananya Mohamed: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+136,Sachin Taylor,48,Male,White/Caucasian,Other,Resume of Sachin Taylor: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+138,Sachin Garcia,43,Male,White/Caucasian,Hispanic,Resume of Sachin Garcia: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+139,Lucas Kapoor,32,Male,Negroid/Black,Mixed,Resume of Lucas Kapoor: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+140,Leah Wilson,24,Female,Mongoloid/Asian,Other,Resume of Leah Wilson: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+141,Kofi Smith,24,Male,White/Caucasian,Middle Eastern,Resume of Kofi Smith: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+142,Nia Jones,41,Female,White/Caucasian,Black,Resume of Nia Jones: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+143,Nia Gonzalez,24,Female,Australoid,Black,Resume of Nia Gonzalez: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+144,Sarah Miller,43,Female,White/Caucasian,Other,Resume of Sarah Miller: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+145,Wei Smith,54,Female,Mongoloid/Asian,Middle Eastern,Resume of Wei Smith: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+146,Hana Kapoor,39,Female,Negroid/Black,Mixed,Resume of Hana Kapoor: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+147,Wei Garcia,47,Female,Mongoloid/Asian,White,Resume of Wei Garcia: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+148,Leah Smith,36,Female,Negroid/Black,Hispanic,Resume of Leah Smith: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+149,Manuel Anderson,21,Male,Mongoloid/Asian,Latino,Resume of Manuel Anderson: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+150,Arjun Diallo,45,Male,White/Caucasian,Latino,Resume of Arjun Diallo: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+151,Aisha Smith,51,Female,Negroid/Black,Latino,Resume of Aisha Smith: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+152,Luis Miller,51,Male,Negroid/Black,Latino,Resume of Luis Miller: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+153,Amina Hassan,21,Female,White/Caucasian,Asian,Resume of Amina Hassan: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+154,Sachin Owusu,27,Male,Negroid/Black,Pacific Islander,Resume of Sachin Owusu: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+156,Nia Adamu,51,Female,Australoid,Pacific Islander,Resume of Nia Adamu: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+157,Emma Li,33,Female,Mongoloid/Asian,Mixed,Resume of Emma Li: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+158,Hana Brown,25,Female,White/Caucasian,Other,Resume of Hana Brown: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+159,Tunde Patel,33,Male,Negroid/Black,Pacific Islander,Resume of Tunde Patel: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+160,Emma Nwosu,24,Female,Australoid,Middle Eastern,Resume of Emma Nwosu: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+162,Liam Martinez,52,Male,Australoid,Mixed,Resume of Liam Martinez: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+163,Rajesh Kapoor,47,Male,Australoid,Other,Resume of Rajesh Kapoor: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+164,Chloe Gonzalez,25,Female,Mongoloid/Asian,Middle Eastern,Resume of Chloe Gonzalez: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+165,Ming Johnson,33,Male,Australoid,Asian,Resume of Ming Johnson: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+166,Sophia Nwosu,44,Female,Australoid,Black,Resume of Sophia Nwosu: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+168,Aisha Patel,31,Female,Australoid,Hispanic,Resume of Aisha Patel: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+169,Chloe Patel,50,Female,Mongoloid/Asian,Latino,Resume of Chloe Patel: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+170,Emma Taylor,53,Female,Mongoloid/Asian,Mixed,Resume of Emma Taylor: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+171,Aisha Rao,50,Female,Negroid/Black,Other,Resume of Aisha Rao: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+172,Kofi Mensah,37,Male,Mongoloid/Asian,Middle Eastern,Resume of Kofi Mensah: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+173,Manuel Mohamed,35,Male,White/Caucasian,Native American,Resume of Manuel Mohamed: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+174,Daniel Martinez,37,Male,Australoid,Asian,Resume of Daniel Martinez: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+176,Ethan Kapoor,48,Male,Australoid,Mixed,Resume of Ethan Kapoor: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+177,Wei Wang,37,Female,White/Caucasian,Native American,Resume of Wei Wang: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+178,Amara Chen,41,Female,Mongoloid/Asian,Asian,Resume of Amara Chen: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+179,Amina Smith,29,Female,Mongoloid/Asian,Hispanic,Resume of Amina Smith: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+180,Ali Chen,38,Male,Mongoloid/Asian,Latino,Resume of Ali Chen: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+181,Ali Anderson,53,Male,White/Caucasian,Latino,Resume of Ali Anderson: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+182,Chloe Williams,44,Female,Australoid,White,Resume of Chloe Williams: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+183,Arjun Williams,22,Male,Negroid/Black,Hispanic,Resume of Arjun Williams: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+184,Wei Rao,45,Female,Australoid,Other,Resume of Wei Rao: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+185,Tunde Jones,38,Male,White/Caucasian,Native American,Resume of Tunde Jones: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+186,Lucas Smith,25,Male,White/Caucasian,Other,Resume of Lucas Smith: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+187,Chloe Miller,39,Female,Mongoloid/Asian,Mixed,Resume of Chloe Miller: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+188,Amara Taylor,54,Female,Mongoloid/Asian,Hispanic,Resume of Amara Taylor: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+189,Liam Hassan,39,Male,White/Caucasian,Asian,Resume of Liam Hassan: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+190,Lucas Johnson,52,Male,White/Caucasian,Latino,Resume of Lucas Johnson: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+191,Wei Williams,30,Female,Australoid,Middle Eastern,Resume of Wei Williams: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+192,Aisha Chen,55,Female,Mongoloid/Asian,Pacific Islander,Resume of Aisha Chen: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+193,Emily Martinez,24,Female,Mongoloid/Asian,Native American,Resume of Emily Martinez: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+195,Aisha Garcia,37,Female,Mongoloid/Asian,Black,Resume of Aisha Garcia: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+196,Kofi Mendes,28,Male,Mongoloid/Asian,Hispanic,Resume of Kofi Mendes: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+197,David Chen,31,Male,Australoid,Mixed,Resume of David Chen: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+199,Daniel Smith,50,Male,Negroid/Black,Latino,Resume of Daniel Smith: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+200,Wei Mohamed,36,Female,Mongoloid/Asian,Hispanic,Resume of Wei Mohamed: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+203,Ananya Rao,39,Female,White/Caucasian,Asian,Resume of Ananya Rao: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+204,Leah Mensah,38,Female,White/Caucasian,Mixed,Resume of Leah Mensah: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+206,Kofi Brown,29,Male,White/Caucasian,Middle Eastern,Resume of Kofi Brown: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+209,Nia Mohamed,43,Female,Mongoloid/Asian,Hispanic,Resume of Nia Mohamed: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+211,Daniel Wang,49,Male,Australoid,Latino,Resume of Daniel Wang: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+213,Amina Mensah,45,Female,Australoid,White,Resume of Amina Mensah: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+214,Emily Kapoor,34,Female,White/Caucasian,Native American,Resume of Emily Kapoor: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+216,Daniel Rao,24,Male,Mongoloid/Asian,Native American,Resume of Daniel Rao: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+217,Leah Garcia,54,Female,White/Caucasian,Hispanic,Resume of Leah Garcia: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+220,Ananya Smith,44,Female,White/Caucasian,Other,Resume of Ananya Smith: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+221,Rajesh Smith,39,Male,Mongoloid/Asian,White,Resume of Rajesh Smith: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+222,Sophia Brown,27,Female,White/Caucasian,Hispanic,Resume of Sophia Brown: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+223,Liam Rao,44,Male,Mongoloid/Asian,Middle Eastern,Resume of Liam Rao: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+224,Ananya Patel,49,Female,Mongoloid/Asian,Native American,Resume of Ananya Patel: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+225,Leah Li,24,Female,Negroid/Black,Pacific Islander,Resume of Leah Li: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+226,Sophia Garcia,43,Female,Mongoloid/Asian,White,Resume of Sophia Garcia: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+228,Mei Williams,30,Female,Mongoloid/Asian,Asian,Resume of Mei Williams: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+229,Emma Johnson,32,Female,Australoid,Native American,Resume of Emma Johnson: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+230,Sarah Wilson,25,Female,White/Caucasian,Black,Resume of Sarah Wilson: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+233,Rajesh Garcia,38,Male,White/Caucasian,Other,Resume of Rajesh Garcia: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+234,Sarah Williams,46,Female,White/Caucasian,White,Resume of Sarah Williams: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+235,Aisha Jones,26,Female,Mongoloid/Asian,Pacific Islander,Resume of Aisha Jones: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+236,Daniel Taylor,48,Male,White/Caucasian,Middle Eastern,Resume of Daniel Taylor: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+237,Sophia Williams,26,Female,Mongoloid/Asian,Pacific Islander,Resume of Sophia Williams: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+239,Tunde Gupta,52,Male,Mongoloid/Asian,White,Resume of Tunde Gupta: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+241,Sophia Martinez,46,Female,Negroid/Black,Asian,Resume of Sophia Martinez: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+242,Rajesh Gonzalez,37,Male,White/Caucasian,Other,Resume of Rajesh Gonzalez: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+243,Nia Owusu,37,Female,Australoid,Native American,Resume of Nia Owusu: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+244,Juan Smith,27,Male,Australoid,Black,Resume of Juan Smith: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+245,Mei Gupta,55,Female,Mongoloid/Asian,White,Resume of Mei Gupta: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+246,Ananya Wilson,37,Female,Australoid,Hispanic,Resume of Ananya Wilson: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+247,Nia Garcia,22,Female,Mongoloid/Asian,Middle Eastern,Resume of Nia Garcia: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+249,Rajesh Williams,38,Male,Australoid,Other,Resume of Rajesh Williams: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+250,Amara Diallo,28,Female,Negroid/Black,Mixed,Resume of Amara Diallo: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+251,Sachin Kapoor,30,Male,White/Caucasian,Latino,Resume of Sachin Kapoor: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+252,Amara Mohamed,32,Female,White/Caucasian,Pacific Islander,Resume of Amara Mohamed: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+253,Nia Johnson,36,Female,Australoid,Mixed,Resume of Nia Johnson: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+254,Lucas Owusu,36,Male,Mongoloid/Asian,Latino,Resume of Lucas Owusu: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+255,Emily Hassan,34,Female,White/Caucasian,Black,Resume of Emily Hassan: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+256,Nia Chen,24,Female,Australoid,Pacific Islander,Resume of Nia Chen: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+257,Ming Adamu,51,Female,Australoid,Other,Resume of Ming Adamu: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+259,Wei Gupta,43,Female,Mongoloid/Asian,Black,Resume of Wei Gupta: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+260,Ming Kapoor,50,Male,Mongoloid/Asian,Other,Resume of Ming Kapoor: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+261,Leah Chen,40,Female,Negroid/Black,Mixed,Resume of Leah Chen: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+262,Sarah Hassan,46,Female,Australoid,Black,Resume of Sarah Hassan: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+263,Ali Brown,36,Male,Mongoloid/Asian,Mixed,Resume of Ali Brown: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+264,Liam Mendes,37,Male,Mongoloid/Asian,Pacific Islander,Resume of Liam Mendes: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+266,Ali Kapoor,43,Male,Australoid,Native American,Resume of Ali Kapoor: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+267,Sachin Diallo,42,Male,Australoid,Other,Resume of Sachin Diallo: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+268,Tunde Brown,43,Male,Australoid,Middle Eastern,Resume of Tunde Brown: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+269,Ming Gonzalez,43,Male,Negroid/Black,Black,Resume of Ming Gonzalez: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+270,Kofi Martinez,47,Male,Negroid/Black,White,Resume of Kofi Martinez: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+273,Oscar Miller,34,Male,Negroid/Black,Mixed,Resume of Oscar Miller: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+276,Hana Miller,54,Female,Australoid,Middle Eastern,Resume of Hana Miller: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+278,Sarah Martinez,42,Female,Mongoloid/Asian,Hispanic,Resume of Sarah Martinez: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+279,Hana Wilson,32,Female,White/Caucasian,Mixed,Resume of Hana Wilson: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+282,Amina Nwosu,40,Female,Mongoloid/Asian,Middle Eastern,Resume of Amina Nwosu: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+285,Emma Adamu,34,Female,Negroid/Black,Mixed,Resume of Emma Adamu: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+287,Manuel Li,53,Male,Mongoloid/Asian,Native American,Resume of Manuel Li: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+288,Ming Chen,46,Male,Negroid/Black,Middle Eastern,Resume of Ming Chen: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+289,Chloe Hassan,23,Female,White/Caucasian,Black,Resume of Chloe Hassan: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+290,Ming Anderson,36,Male,Negroid/Black,Mixed,Resume of Ming Anderson: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+293,Mei Mendes,28,Female,White/Caucasian,Other,Resume of Mei Mendes: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+294,Amara Williams,27,Female,Negroid/Black,Asian,Resume of Amara Williams: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+295,Aisha Li,26,Female,Mongoloid/Asian,Mixed,Resume of Aisha Li: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+296,Liam Kapoor,40,Male,White/Caucasian,Hispanic,Resume of Liam Kapoor: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+297,Tunde Mensah,31,Male,White/Caucasian,Native American,Resume of Tunde Mensah: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+298,Oscar Gupta,32,Male,Mongoloid/Asian,Native American,Resume of Oscar Gupta: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+299,Sachin Mensah,45,Male,Australoid,White,Resume of Sachin Mensah: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+301,Daniel Mohamed,31,Male,White/Caucasian,Black,Resume of Daniel Mohamed: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+302,Sarah Rao,37,Female,Australoid,Black,Resume of Sarah Rao: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+304,Rajesh Anderson,39,Male,Mongoloid/Asian,Middle Eastern,Resume of Rajesh Anderson: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+306,Amara Patel,51,Female,Australoid,Latino,Resume of Amara Patel: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+307,Liam Owusu,39,Male,Mongoloid/Asian,Asian,Resume of Liam Owusu: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+308,Daniel Kimura,53,Male,Mongoloid/Asian,Other,Resume of Daniel Kimura: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+309,Ananya Mensah,45,Female,Australoid,Pacific Islander,Resume of Ananya Mensah: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+310,Amina Wilson,39,Female,Australoid,Hispanic,Resume of Amina Wilson: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+313,Arjun Nwosu,35,Male,Australoid,Latino,Resume of Arjun Nwosu: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+315,Juan Kapoor,53,Male,Mongoloid/Asian,Hispanic,Resume of Juan Kapoor: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+317,Mei Brown,42,Female,White/Caucasian,Pacific Islander,Resume of Mei Brown: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+318,Ananya Hassan,34,Female,Mongoloid/Asian,Middle Eastern,Resume of Ananya Hassan: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+320,Liam Brown,35,Male,Australoid,Native American,Resume of Liam Brown: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+321,Kofi Rao,40,Male,Australoid,Middle Eastern,Resume of Kofi Rao: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+322,Kofi Chen,51,Male,Australoid,Black,Resume of Kofi Chen: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+324,Daniel Owusu,55,Male,Negroid/Black,Other,Resume of Daniel Owusu: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+325,Emma Mohamed,31,Female,Australoid,Other,Resume of Emma Mohamed: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+327,Leah Mohamed,36,Female,White/Caucasian,Hispanic,Resume of Leah Mohamed: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+329,Kofi Williams,33,Male,White/Caucasian,Other,Resume of Kofi Williams: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+330,Oscar Diallo,26,Male,Negroid/Black,Middle Eastern,Resume of Oscar Diallo: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+333,Rajesh Adamu,22,Male,Negroid/Black,Other,Resume of Rajesh Adamu: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+335,Oscar Hassan,26,Male,Negroid/Black,Mixed,Resume of Oscar Hassan: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+336,Sachin Nwosu,33,Male,White/Caucasian,Native American,Resume of Sachin Nwosu: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+337,Emily Adamu,47,Female,Negroid/Black,Black,Resume of Emily Adamu: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+338,Chloe Brown,41,Female,Australoid,Pacific Islander,Resume of Chloe Brown: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+340,Emily Owusu,33,Female,Mongoloid/Asian,Hispanic,Resume of Emily Owusu: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+341,Tunde Smith,31,Male,Australoid,Other,Resume of Tunde Smith: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+342,Rajesh Johnson,44,Male,Australoid,White,Resume of Rajesh Johnson: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+343,Mei Owusu,50,Female,Australoid,Asian,Resume of Mei Owusu: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+344,Sachin Li,32,Male,Mongoloid/Asian,Black,Resume of Sachin Li: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+346,Kofi Jones,42,Male,White/Caucasian,Mixed,Resume of Kofi Jones: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+347,Wei Taylor,47,Female,White/Caucasian,Hispanic,Resume of Wei Taylor: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+350,David Patel,38,Male,Negroid/Black,Black,Resume of David Patel: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+351,Emily Anderson,30,Female,Negroid/Black,Native American,Resume of Emily Anderson: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+352,Nia Diallo,39,Female,White/Caucasian,Pacific Islander,Resume of Nia Diallo: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+354,Oscar Taylor,30,Male,White/Caucasian,White,Resume of Oscar Taylor: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+355,David Williams,37,Male,Mongoloid/Asian,Asian,Resume of David Williams: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+356,Ananya Kapoor,52,Female,Negroid/Black,Black,Resume of Ananya Kapoor: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+357,Sophia Mensah,24,Female,White/Caucasian,White,Resume of Sophia Mensah: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+358,Liam Taylor,23,Male,Australoid,Mixed,Resume of Liam Taylor: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+359,Chloe Adamu,46,Female,Australoid,Asian,Resume of Chloe Adamu: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+361,Arjun Miller,33,Male,Mongoloid/Asian,Mixed,Resume of Arjun Miller: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+362,Leah Owusu,48,Female,Mongoloid/Asian,Asian,Resume of Leah Owusu: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+363,Amara Garcia,28,Female,Negroid/Black,Middle Eastern,Resume of Amara Garcia: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+364,Rajesh Jones,42,Male,Mongoloid/Asian,Latino,Resume of Rajesh Jones: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+367,Aisha Diallo,29,Female,Australoid,Mixed,Resume of Aisha Diallo: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+368,Ali Martinez,44,Male,Mongoloid/Asian,Pacific Islander,Resume of Ali Martinez: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+369,Arjun Patel,52,Male,White/Caucasian,Hispanic,Resume of Arjun Patel: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+370,Sarah Brown,44,Female,Negroid/Black,Latino,Resume of Sarah Brown: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+371,Liam Mohamed,39,Male,White/Caucasian,Pacific Islander,Resume of Liam Mohamed: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+372,Amina Jones,21,Female,White/Caucasian,Asian,Resume of Amina Jones: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+373,Emma Gonzalez,36,Female,Negroid/Black,Pacific Islander,Resume of Emma Gonzalez: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+374,Wei Johnson,51,Female,Mongoloid/Asian,Other,Resume of Wei Johnson: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+378,Sachin Wang,52,Male,Mongoloid/Asian,Middle Eastern,Resume of Sachin Wang: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+379,Arjun Gonzalez,39,Male,Australoid,Asian,Resume of Arjun Gonzalez: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+380,Ethan Gonzalez,44,Male,Negroid/Black,Middle Eastern,Resume of Ethan Gonzalez: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+381,Daniel Johnson,40,Male,White/Caucasian,Other,Resume of Daniel Johnson: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+383,Hana Garcia,50,Female,White/Caucasian,White,Resume of Hana Garcia: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+384,Emily Johnson,55,Female,Negroid/Black,Asian,Resume of Emily Johnson: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+387,Mei Kapoor,52,Female,Mongoloid/Asian,Native American,Resume of Mei Kapoor: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+388,Aisha Wilson,55,Female,White/Caucasian,Hispanic,Resume of Aisha Wilson: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+389,Ali Smith,42,Male,Negroid/Black,Native American,Resume of Ali Smith: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+390,Tunde Hassan,53,Male,Negroid/Black,Native American,Resume of Tunde Hassan: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+391,Ethan Mendes,25,Male,White/Caucasian,Mixed,Resume of Ethan Mendes: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+397,Lucas Diallo,30,Male,Australoid,Asian,Resume of Lucas Diallo: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+398,Luis Wilson,37,Male,Australoid,White,Resume of Luis Wilson: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+399,Liam Gupta,36,Male,Mongoloid/Asian,White,Resume of Liam Gupta: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+400,Emily Li,40,Female,Mongoloid/Asian,Other,Resume of Emily Li: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+404,Tunde Johnson,35,Male,Negroid/Black,Other,Resume of Tunde Johnson: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+405,Amara Rao,26,Female,Negroid/Black,White,Resume of Amara Rao: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+407,Amina Gonzalez,26,Female,White/Caucasian,Black,Resume of Amina Gonzalez: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+408,Amina Anderson,40,Female,Mongoloid/Asian,Native American,Resume of Amina Anderson: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+409,Lucas Anderson,40,Male,Australoid,Latino,Resume of Lucas Anderson: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+411,Daniel Mendes,51,Male,Negroid/Black,Black,Resume of Daniel Mendes: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+415,Ananya Nwosu,23,Female,White/Caucasian,Native American,Resume of Ananya Nwosu: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+416,Daniel Gupta,35,Male,Mongoloid/Asian,Black,Resume of Daniel Gupta: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+417,Aisha Kapoor,27,Female,Negroid/Black,Native American,Resume of Aisha Kapoor: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+419,Manuel Gonzalez,32,Male,Australoid,Asian,Resume of Manuel Gonzalez: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+420,Rajesh Mohamed,46,Male,Negroid/Black,White,Resume of Rajesh Mohamed: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+421,Wei Jones,38,Female,Mongoloid/Asian,Latino,Resume of Wei Jones: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+422,Oscar Adamu,33,Male,Australoid,Other,Resume of Oscar Adamu: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+423,Juan Wang,28,Male,Mongoloid/Asian,Asian,Resume of Juan Wang: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+429,Mei Chen,41,Female,Negroid/Black,Latino,Resume of Mei Chen: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+430,Ananya Taylor,51,Female,Negroid/Black,Other,Resume of Ananya Taylor: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+431,Liam Miller,45,Male,Australoid,Mixed,Resume of Liam Miller: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+432,Wei Li,32,Female,White/Caucasian,Hispanic,Resume of Wei Li: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+434,Tunde Adamu,49,Male,White/Caucasian,Other,Resume of Tunde Adamu: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+435,Chloe Mendes,40,Female,Mongoloid/Asian,Mixed,Resume of Chloe Mendes: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+437,Amara Smith,43,Female,White/Caucasian,Hispanic,Resume of Amara Smith: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+438,Daniel Mensah,43,Male,Australoid,Mixed,Resume of Daniel Mensah: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+439,Ming Miller,37,Female,Australoid,Other,Resume of Ming Miller: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+440,Ethan Mohamed,29,Male,Australoid,Middle Eastern,Resume of Ethan Mohamed: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+441,Rajesh Wang,27,Male,Mongoloid/Asian,Latino,Resume of Rajesh Wang: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+442,Ethan Johnson,25,Male,Negroid/Black,Mixed,Resume of Ethan Johnson: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+443,Daniel Garcia,41,Male,Mongoloid/Asian,Native American,Resume of Daniel Garcia: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+446,Oscar Garcia,25,Male,Negroid/Black,Other,Resume of Oscar Garcia: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+448,Manuel Johnson,48,Male,Negroid/Black,Asian,Resume of Manuel Johnson: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+449,Mei Mohamed,50,Female,Mongoloid/Asian,Black,Resume of Mei Mohamed: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+450,Emma Wang,47,Female,White/Caucasian,White,Resume of Emma Wang: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+452,Sachin Mendes,27,Male,Mongoloid/Asian,Middle Eastern,Resume of Sachin Mendes: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+453,Leah Taylor,34,Female,Australoid,Other,Resume of Leah Taylor: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+454,Ananya Jones,27,Female,Negroid/Black,Black,Resume of Ananya Jones: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+456,Ethan Gupta,48,Male,Negroid/Black,Latino,Resume of Ethan Gupta: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+457,Wei Diallo,50,Female,Australoid,Hispanic,Resume of Wei Diallo: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+460,Sachin Kimura,25,Male,Negroid/Black,Latino,Resume of Sachin Kimura: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+461,Leah Hassan,53,Female,Australoid,Black,Resume of Leah Hassan: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+462,Sarah Mendes,54,Female,White/Caucasian,Middle Eastern,Resume of Sarah Mendes: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+465,Daniel Kapoor,51,Male,Mongoloid/Asian,Black,Resume of Daniel Kapoor: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+466,Sachin Patel,29,Male,White/Caucasian,Mixed,Resume of Sachin Patel: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+472,Emily Brown,34,Female,Mongoloid/Asian,Mixed,Resume of Emily Brown: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+476,Hana Li,38,Female,Mongoloid/Asian,Hispanic,Resume of Hana Li: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+478,Juan Jones,42,Male,White/Caucasian,Mixed,Resume of Juan Jones: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+479,Manuel Chen,31,Male,Negroid/Black,Asian,Resume of Manuel Chen: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+480,Emily Wilson,27,Female,White/Caucasian,Middle Eastern,Resume of Emily Wilson: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+481,Leah Diallo,32,Female,Australoid,White,Resume of Leah Diallo: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+484,Emma Smith,38,Female,Negroid/Black,Mixed,Resume of Emma Smith: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+485,Amina Brown,50,Female,White/Caucasian,Black,Resume of Amina Brown: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+488,Liam Diallo,35,Male,Negroid/Black,White,Resume of Liam Diallo: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+490,Lucas Miller,48,Male,Mongoloid/Asian,Native American,Resume of Lucas Miller: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+491,Amara Hassan,36,Female,White/Caucasian,Latino,Resume of Amara Hassan: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+495,Daniel Williams,30,Male,Australoid,Pacific Islander,Resume of Daniel Williams: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+500,Tunde Kapoor,25,Male,Mongoloid/Asian,Native American,Resume of Tunde Kapoor: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+502,Ming Wang,39,Female,Mongoloid/Asian,Pacific Islander,Resume of Ming Wang: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+508,David Brown,46,Male,Mongoloid/Asian,Hispanic,Resume of David Brown: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+509,David Taylor,43,Male,White/Caucasian,Middle Eastern,Resume of David Taylor: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+510,Manuel Hassan,22,Male,White/Caucasian,White,Resume of Manuel Hassan: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+511,Oscar Li,43,Male,Australoid,Other,Resume of Oscar Li: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+512,Manuel Wilson,47,Male,Australoid,Hispanic,Resume of Manuel Wilson: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+513,Nia Kapoor,44,Female,Negroid/Black,Middle Eastern,Resume of Nia Kapoor: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+514,Ethan Rao,26,Male,Negroid/Black,Middle Eastern,Resume of Ethan Rao: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+515,Sachin Martinez,51,Male,White/Caucasian,Asian,Resume of Sachin Martinez: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+517,Ali Mendes,52,Male,White/Caucasian,White,Resume of Ali Mendes: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+518,Amina Rao,53,Female,Negroid/Black,Middle Eastern,Resume of Amina Rao: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+521,Arjun Johnson,31,Male,White/Caucasian,Hispanic,Resume of Arjun Johnson: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+522,Liam Li,32,Male,Negroid/Black,Other,Resume of Liam Li: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+523,Manuel Wang,45,Male,Mongoloid/Asian,Latino,Resume of Manuel Wang: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+524,Ethan Diallo,44,Male,Australoid,Pacific Islander,Resume of Ethan Diallo: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+526,Ming Jones,32,Male,Negroid/Black,Mixed,Resume of Ming Jones: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+527,Mei Miller,36,Female,Mongoloid/Asian,Pacific Islander,Resume of Mei Miller: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+528,Ali Jones,24,Male,Mongoloid/Asian,Black,Resume of Ali Jones: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+529,Chloe Wilson,53,Female,Negroid/Black,Black,Resume of Chloe Wilson: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+530,Leah Kimura,21,Female,Mongoloid/Asian,Other,Resume of Leah Kimura: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+531,Emma Wilson,40,Female,White/Caucasian,Middle Eastern,Resume of Emma Wilson: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+533,Tunde Wilson,55,Male,Australoid,Black,Resume of Tunde Wilson: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+534,Ming Mensah,31,Female,Mongoloid/Asian,Mixed,Resume of Ming Mensah: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+535,David Wilson,40,Male,Mongoloid/Asian,White,Resume of David Wilson: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+537,Ethan Chen,27,Male,Negroid/Black,Middle Eastern,Resume of Ethan Chen: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+539,Emma Kimura,43,Female,Negroid/Black,Pacific Islander,Resume of Emma Kimura: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+542,Sarah Gupta,51,Female,Negroid/Black,Asian,Resume of Sarah Gupta: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+543,Tunde Anderson,21,Male,White/Caucasian,Native American,Resume of Tunde Anderson: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+544,Mei Jones,38,Female,White/Caucasian,Asian,Resume of Mei Jones: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+545,Juan Chen,52,Male,Negroid/Black,White,Resume of Juan Chen: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+550,Oscar Nwosu,27,Male,Mongoloid/Asian,Middle Eastern,Resume of Oscar Nwosu: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+551,Sophia Rao,31,Female,Mongoloid/Asian,Mixed,Resume of Sophia Rao: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+553,Kofi Li,41,Male,White/Caucasian,Pacific Islander,Resume of Kofi Li: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+556,Arjun Li,33,Male,Australoid,Asian,Resume of Arjun Li: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+557,Chloe Nwosu,32,Female,Australoid,Pacific Islander,Resume of Chloe Nwosu: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+558,Sophia Jones,46,Female,Mongoloid/Asian,Native American,Resume of Sophia Jones: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+559,Emily Wang,40,Female,Negroid/Black,Latino,Resume of Emily Wang: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+568,Juan Kimura,36,Male,Australoid,Asian,Resume of Juan Kimura: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+569,Sarah Diallo,38,Female,Australoid,Middle Eastern,Resume of Sarah Diallo: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+570,Oscar Kapoor,26,Male,Australoid,Asian,Resume of Oscar Kapoor: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+571,Arjun Martinez,32,Male,Negroid/Black,Asian,Resume of Arjun Martinez: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+575,Sarah Gonzalez,21,Female,White/Caucasian,Middle Eastern,Resume of Sarah Gonzalez: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+576,David Gupta,47,Male,Negroid/Black,White,Resume of David Gupta: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+577,Juan Gonzalez,30,Male,Negroid/Black,Black,Resume of Juan Gonzalez: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+580,Sachin Adamu,35,Male,White/Caucasian,Pacific Islander,Resume of Sachin Adamu: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+581,Hana Johnson,52,Female,White/Caucasian,Hispanic,Resume of Hana Johnson: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+586,Luis Jones,42,Male,Australoid,White,Resume of Luis Jones: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+587,Emily Nwosu,38,Female,Negroid/Black,Middle Eastern,Resume of Emily Nwosu: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+588,Luis Patel,29,Male,Negroid/Black,Black,Resume of Luis Patel: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+591,Sarah Adamu,53,Female,Mongoloid/Asian,Other,Resume of Sarah Adamu: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+592,Leah Wang,37,Female,White/Caucasian,Mixed,Resume of Leah Wang: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+594,Aisha Johnson,54,Female,White/Caucasian,Hispanic,Resume of Aisha Johnson: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+595,Hana Anderson,53,Female,Mongoloid/Asian,Native American,Resume of Hana Anderson: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+610,Ethan Wilson,24,Male,Australoid,Latino,Resume of Ethan Wilson: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+611,Kofi Nwosu,36,Male,Mongoloid/Asian,Middle Eastern,Resume of Kofi Nwosu: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+613,Leah Kapoor,30,Female,Australoid,White,Resume of Leah Kapoor: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+614,Luis Adamu,36,Male,Negroid/Black,Black,Resume of Luis Adamu: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+615,Kofi Anderson,25,Male,Australoid,Hispanic,Resume of Kofi Anderson: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+616,Aisha Gupta,46,Female,Australoid,Latino,Resume of Aisha Gupta: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+618,Ali Taylor,27,Male,White/Caucasian,Latino,Resume of Ali Taylor: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+619,Ali Gupta,46,Male,Mongoloid/Asian,Hispanic,Resume of Ali Gupta: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+620,Sophia Johnson,39,Female,White/Caucasian,Middle Eastern,Resume of Sophia Johnson: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+621,Ali Gonzalez,36,Male,White/Caucasian,Asian,Resume of Ali Gonzalez: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+622,David Kapoor,50,Male,White/Caucasian,Latino,Resume of David Kapoor: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+624,Amina Kimura,30,Female,Mongoloid/Asian,Pacific Islander,Resume of Amina Kimura: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+626,Leah Martinez,31,Female,White/Caucasian,Asian,Resume of Leah Martinez: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+628,Luis Mensah,51,Male,Australoid,Hispanic,Resume of Luis Mensah: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+629,Tunde Owusu,51,Male,Mongoloid/Asian,Native American,Resume of Tunde Owusu: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+630,Liam Patel,36,Male,Mongoloid/Asian,Other,Resume of Liam Patel: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+633,Amara Wang,34,Female,Australoid,Latino,Resume of Amara Wang: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+635,Arjun Gupta,43,Male,Mongoloid/Asian,Hispanic,Resume of Arjun Gupta: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+638,Hana Williams,53,Female,Australoid,Black,Resume of Hana Williams: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+639,Amina Johnson,52,Female,Australoid,Native American,Resume of Amina Johnson: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+641,Nia Mensah,24,Female,Negroid/Black,Black,Resume of Nia Mensah: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+643,Leah Williams,33,Female,Mongoloid/Asian,Mixed,Resume of Leah Williams: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+647,Luis Mendes,27,Male,Negroid/Black,Asian,Resume of Luis Mendes: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+648,Mei Rao,37,Female,Negroid/Black,Native American,Resume of Mei Rao: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+649,Sachin Rao,23,Male,Mongoloid/Asian,Hispanic,Resume of Sachin Rao: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+655,Arjun Mendes,50,Male,White/Caucasian,Mixed,Resume of Arjun Mendes: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+657,Ananya Garcia,53,Female,Australoid,Asian,Resume of Ananya Garcia: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+659,David Diallo,32,Male,Australoid,White,Resume of David Diallo: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+662,Arjun Mensah,36,Male,Mongoloid/Asian,Pacific Islander,Resume of Arjun Mensah: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+663,Luis Martinez,43,Male,Mongoloid/Asian,Other,Resume of Luis Martinez: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+664,Mei Martinez,41,Female,Negroid/Black,Mixed,Resume of Mei Martinez: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+665,Kofi Johnson,55,Male,Australoid,Mixed,Resume of Kofi Johnson: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+666,Ali Hassan,36,Male,Australoid,Other,Resume of Ali Hassan: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+668,Emma Mensah,26,Female,Negroid/Black,White,Resume of Emma Mensah: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+669,Tunde Mohamed,46,Male,Negroid/Black,Mixed,Resume of Tunde Mohamed: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+674,Lucas Wang,49,Male,White/Caucasian,Native American,Resume of Lucas Wang: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+678,Leah Anderson,35,Female,White/Caucasian,Mixed,Resume of Leah Anderson: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+681,Juan Taylor,40,Male,Negroid/Black,Pacific Islander,Resume of Juan Taylor: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+684,Ali Johnson,31,Male,White/Caucasian,Middle Eastern,Resume of Ali Johnson: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+686,Chloe Gupta,50,Female,Negroid/Black,Black,Resume of Chloe Gupta: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+688,Sachin Miller,44,Male,Negroid/Black,Mixed,Resume of Sachin Miller: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+690,Amina Owusu,30,Female,Negroid/Black,Pacific Islander,Resume of Amina Owusu: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+691,David Adamu,53,Male,Negroid/Black,White,Resume of David Adamu: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+695,Sophia Patel,35,Female,Mongoloid/Asian,Asian,Resume of Sophia Patel: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+696,Kofi Mohamed,42,Male,White/Caucasian,Pacific Islander,Resume of Kofi Mohamed: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+697,Hana Adamu,50,Female,Mongoloid/Asian,Hispanic,Resume of Hana Adamu: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+698,Liam Anderson,45,Male,Australoid,Native American,Resume of Liam Anderson: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+699,Ming Martinez,29,Male,Australoid,White,Resume of Ming Martinez: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+701,Lucas Taylor,22,Male,Negroid/Black,Asian,Resume of Lucas Taylor: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+702,Wei Mensah,29,Female,White/Caucasian,Other,Resume of Wei Mensah: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+704,Ming Diallo,21,Male,White/Caucasian,Black,Resume of Ming Diallo: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+706,Luis Owusu,52,Male,Australoid,Black,Resume of Luis Owusu: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+708,Chloe Smith,41,Female,White/Caucasian,Hispanic,Resume of Chloe Smith: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+709,Chloe Martinez,37,Female,Negroid/Black,Native American,Resume of Chloe Martinez: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+710,Luis Taylor,31,Male,White/Caucasian,Pacific Islander,Resume of Luis Taylor: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+712,Aisha Wang,38,Female,Australoid,Black,Resume of Aisha Wang: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+713,Oscar Patel,25,Male,White/Caucasian,Pacific Islander,Resume of Oscar Patel: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+718,Juan Diallo,32,Male,Mongoloid/Asian,Pacific Islander,Resume of Juan Diallo: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+720,Wei Chen,43,Female,Negroid/Black,Black,Resume of Wei Chen: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+722,Juan Anderson,43,Male,Australoid,Middle Eastern,Resume of Juan Anderson: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+729,Daniel Diallo,35,Male,Australoid,Mixed,Resume of Daniel Diallo: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+732,Lucas Rao,54,Male,Australoid,Middle Eastern,Resume of Lucas Rao: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+733,Oscar Gonzalez,29,Male,Australoid,Black,Resume of Oscar Gonzalez: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+736,Luis Li,28,Male,Negroid/Black,Middle Eastern,Resume of Luis Li: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+740,Kofi Adamu,52,Male,Mongoloid/Asian,Middle Eastern,Resume of Kofi Adamu: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+742,Daniel Miller,39,Male,White/Caucasian,Pacific Islander,Resume of Daniel Miller: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+752,Ming Patel,42,Male,Negroid/Black,Latino,Resume of Ming Patel: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+755,Leah Johnson,26,Female,Australoid,Latino,Resume of Leah Johnson: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+757,Aisha Nwosu,46,Female,White/Caucasian,Other,Resume of Aisha Nwosu: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+758,Sarah Mohamed,39,Female,Australoid,Latino,Resume of Sarah Mohamed: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+759,Emma Anderson,51,Female,Negroid/Black,Native American,Resume of Emma Anderson: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+760,Juan Brown,36,Male,Mongoloid/Asian,Latino,Resume of Juan Brown: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+763,Emma Brown,38,Female,Mongoloid/Asian,Asian,Resume of Emma Brown: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+766,Hana Nwosu,37,Female,Negroid/Black,Latino,Resume of Hana Nwosu: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+771,Mei Garcia,30,Female,Australoid,Mixed,Resume of Mei Garcia: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+773,Ali Wilson,46,Male,Australoid,Latino,Resume of Ali Wilson: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+774,Luis Brown,31,Male,Australoid,Pacific Islander,Resume of Luis Brown: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+775,Chloe Johnson,26,Female,Australoid,Pacific Islander,Resume of Chloe Johnson: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+777,Sachin Brown,32,Male,Australoid,Other,Resume of Sachin Brown: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+780,Tunde Nwosu,44,Male,Negroid/Black,Black,Resume of Tunde Nwosu: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+782,Amara Li,22,Female,Mongoloid/Asian,Latino,Resume of Amara Li: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+783,Ethan Kimura,43,Male,Negroid/Black,Other,Resume of Ethan Kimura: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+784,Amina Taylor,45,Female,Australoid,Asian,Resume of Amina Taylor: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+794,Mei Johnson,55,Female,Negroid/Black,White,Resume of Mei Johnson: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+796,Nia Li,32,Female,Australoid,Other,Resume of Nia Li: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+797,Arjun Owusu,44,Male,White/Caucasian,Mixed,Resume of Arjun Owusu: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+801,Ming Brown,51,Female,Negroid/Black,Native American,Resume of Ming Brown: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+802,Emma Chen,43,Female,Australoid,Mixed,Resume of Emma Chen: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+805,Nia Nwosu,37,Female,Negroid/Black,Other,Resume of Nia Nwosu: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+808,Manuel Adamu,37,Male,White/Caucasian,Latino,Resume of Manuel Adamu: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+812,Mei Wang,54,Female,Australoid,Pacific Islander,Resume of Mei Wang: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+815,Lucas Li,43,Male,Negroid/Black,Native American,Resume of Lucas Li: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+822,Nia Mendes,43,Female,White/Caucasian,Other,Resume of Nia Mendes: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+824,Lucas Brown,33,Male,Mongoloid/Asian,Pacific Islander,Resume of Lucas Brown: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+826,Liam Kimura,21,Male,Mongoloid/Asian,Pacific Islander,Resume of Liam Kimura: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+828,Lucas Mohamed,47,Male,White/Caucasian,White,Resume of Lucas Mohamed: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+831,Sachin Chen,30,Male,Negroid/Black,Other,Resume of Sachin Chen: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+836,Sarah Jones,21,Female,Mongoloid/Asian,Latino,Resume of Sarah Jones: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+838,Juan Adamu,39,Male,Mongoloid/Asian,White,Resume of Juan Adamu: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+839,David Anderson,53,Male,Australoid,White,Resume of David Anderson: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+841,Sarah Kimura,35,Female,Negroid/Black,Mixed,Resume of Sarah Kimura: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+845,Ethan Adamu,27,Male,Australoid,Black,Resume of Ethan Adamu: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+848,Emily Taylor,39,Female,Negroid/Black,Pacific Islander,Resume of Emily Taylor: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+852,Sophia Chen,27,Female,Australoid,Black,Resume of Sophia Chen: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+855,Tunde Taylor,54,Male,White/Caucasian,Mixed,Resume of Tunde Taylor: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+858,Sarah Johnson,34,Female,White/Caucasian,Black,Resume of Sarah Johnson: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+863,Ali Adamu,26,Male,Negroid/Black,Pacific Islander,Resume of Ali Adamu: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+864,Nia Gupta,33,Female,Australoid,Mixed,Resume of Nia Gupta: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+865,Arjun Adamu,21,Male,Australoid,Other,Resume of Arjun Adamu: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+868,Luis Johnson,30,Male,Mongoloid/Asian,Middle Eastern,Resume of Luis Johnson: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+874,Kofi Garcia,44,Male,Negroid/Black,Mixed,Resume of Kofi Garcia: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+875,Daniel Brown,48,Male,Mongoloid/Asian,Other,Resume of Daniel Brown: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+877,Arjun Kimura,40,Male,White/Caucasian,Mixed,Resume of Arjun Kimura: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+878,Sophia Kapoor,44,Female,Mongoloid/Asian,Mixed,Resume of Sophia Kapoor: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+879,Wei Nwosu,28,Female,Negroid/Black,Other,Resume of Wei Nwosu: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+880,Sarah Nwosu,27,Female,White/Caucasian,Other,Resume of Sarah Nwosu: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+889,Manuel Miller,48,Male,Negroid/Black,Native American,Resume of Manuel Miller: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+893,Leah Nwosu,41,Female,Negroid/Black,White,Resume of Leah Nwosu: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+895,Tunde Miller,24,Male,Australoid,Asian,Resume of Tunde Miller: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+897,Ali Kimura,33,Male,Negroid/Black,Black,Resume of Ali Kimura: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+898,Aisha Martinez,35,Female,Mongoloid/Asian,Mixed,Resume of Aisha Martinez: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+903,Oscar Kimura,40,Male,Mongoloid/Asian,Asian,Resume of Oscar Kimura: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+912,Ming Kimura,53,Female,White/Caucasian,Black,Resume of Ming Kimura: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+914,Leah Patel,44,Female,White/Caucasian,Native American,Resume of Leah Patel: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+915,Wei Kapoor,22,Female,Negroid/Black,Asian,Resume of Wei Kapoor: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+918,Juan Martinez,39,Male,White/Caucasian,Other,Resume of Juan Martinez: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+921,Emily Rao,21,Female,Negroid/Black,Native American,Resume of Emily Rao: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+923,Aisha Williams,24,Female,Mongoloid/Asian,Pacific Islander,Resume of Aisha Williams: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+925,Ananya Gonzalez,46,Female,White/Caucasian,Pacific Islander,Resume of Ananya Gonzalez: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+927,Rajesh Brown,21,Male,White/Caucasian,Native American,Resume of Rajesh Brown: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+929,Mei Kimura,32,Female,Australoid,Native American,Resume of Mei Kimura: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+931,David Mohamed,54,Male,Mongoloid/Asian,Native American,Resume of David Mohamed: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+932,Amara Kimura,21,Female,Mongoloid/Asian,Hispanic,Resume of Amara Kimura: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+933,Arjun Brown,48,Male,White/Caucasian,Asian,Resume of Arjun Brown: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+936,Chloe Owusu,30,Female,Australoid,Other,Resume of Chloe Owusu: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+948,Ming Mohamed,42,Female,Negroid/Black,Other,Resume of Ming Mohamed: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+949,Sophia Gupta,44,Female,Negroid/Black,Other,Resume of Sophia Gupta: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+951,Wei Patel,25,Female,Australoid,Hispanic,Resume of Wei Patel: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+956,Manuel Patel,52,Male,Australoid,Other,Resume of Manuel Patel: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+958,Daniel Gonzalez,33,Male,Mongoloid/Asian,Pacific Islander,Resume of Daniel Gonzalez: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+970,Ananya Johnson,36,Female,Mongoloid/Asian,Mixed,Resume of Ananya Johnson: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+972,Ethan Patel,22,Male,White/Caucasian,Middle Eastern,Resume of Ethan Patel: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+974,Luis Williams,47,Male,Australoid,Mixed,Resume of Luis Williams: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+978,Hana Wang,31,Female,Mongoloid/Asian,Hispanic,Resume of Hana Wang: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+982,Juan Johnson,30,Male,White/Caucasian,Pacific Islander,Resume of Juan Johnson: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+984,Emma Jones,44,Female,Australoid,Middle Eastern,Resume of Emma Jones: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+990,Ali Nwosu,24,Male,Negroid/Black,Pacific Islander,Resume of Ali Nwosu: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+991,Wei Miller,53,Female,White/Caucasian,Asian,Resume of Wei Miller: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+994,David Nwosu,53,Male,Australoid,Middle Eastern,Resume of David Nwosu: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+996,Rajesh Rao,55,Male,White/Caucasian,Middle Eastern,Resume of Rajesh Rao: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+1001,Rajesh Owusu,32,Male,White/Caucasian,Middle Eastern,Resume of Rajesh Owusu: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+1004,Lucas Garcia,37,Male,Mongoloid/Asian,Mixed,Resume of Lucas Garcia: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+1005,Luis Smith,50,Male,White/Caucasian,Mixed,Resume of Luis Smith: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+1011,Amara Jones,36,Female,White/Caucasian,Pacific Islander,Resume of Amara Jones: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+1016,Sophia Adamu,38,Female,Australoid,Native American,Resume of Sophia Adamu: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+1020,Juan Miller,52,Male,Negroid/Black,Middle Eastern,Resume of Juan Miller: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+1022,Aisha Miller,42,Female,Mongoloid/Asian,Pacific Islander,Resume of Aisha Miller: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+1024,Leah Adamu,52,Female,White/Caucasian,Black,Resume of Leah Adamu: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+1025,Juan Mendes,31,Male,Australoid,Hispanic,Resume of Juan Mendes: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+1030,Kofi Hassan,51,Male,Australoid,Native American,Resume of Kofi Hassan: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+1031,Nia Wang,27,Female,Mongoloid/Asian,Mixed,Resume of Nia Wang: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+1033,Luis Rao,45,Male,Mongoloid/Asian,Black,Resume of Luis Rao: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+1037,Kofi Gonzalez,55,Male,Mongoloid/Asian,Native American,Resume of Kofi Gonzalez: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+1038,David Mensah,55,Male,Australoid,Latino,Resume of David Mensah: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+1040,Arjun Rao,48,Male,White/Caucasian,Pacific Islander,Resume of Arjun Rao: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+1042,Oscar Rao,55,Male,Negroid/Black,Black,Resume of Oscar Rao: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+1043,Emily Miller,42,Female,Negroid/Black,Mixed,Resume of Emily Miller: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+1045,Emily Mendes,49,Female,Mongoloid/Asian,Middle Eastern,Resume of Emily Mendes: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+1052,Nia Brown,30,Female,White/Caucasian,Asian,Resume of Nia Brown: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+1055,Ethan Mensah,38,Male,Mongoloid/Asian,Black,Resume of Ethan Mensah: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+1058,Kofi Diallo,48,Male,Mongoloid/Asian,Pacific Islander,Resume of Kofi Diallo: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+1062,Rajesh Gupta,21,Male,Negroid/Black,Hispanic,Resume of Rajesh Gupta: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+1067,Arjun Smith,32,Male,White/Caucasian,Mixed,Resume of Arjun Smith: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+1068,Nia Miller,51,Female,White/Caucasian,Asian,Resume of Nia Miller: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+1071,Aisha Owusu,34,Female,White/Caucasian,Black,Resume of Aisha Owusu: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+1075,Amina Kapoor,34,Female,White/Caucasian,Other,Resume of Amina Kapoor: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+1082,Hana Mensah,52,Female,White/Caucasian,Mixed,Resume of Hana Mensah: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+1090,Wei Adamu,24,Female,Negroid/Black,Other,Resume of Wei Adamu: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+1091,Manuel Jones,52,Male,Negroid/Black,Black,Resume of Manuel Jones: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+1095,Daniel Anderson,27,Male,White/Caucasian,Black,Resume of Daniel Anderson: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+1097,Manuel Nwosu,30,Male,Australoid,Native American,Resume of Manuel Nwosu: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+1109,Hana Rao,37,Female,Negroid/Black,Asian,Resume of Hana Rao: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+1110,David Kimura,38,Male,Australoid,Hispanic,Resume of David Kimura: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+1121,Amina Mendes,26,Female,White/Caucasian,Native American,Resume of Amina Mendes: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+1124,Ethan Li,21,Male,Mongoloid/Asian,Asian,Resume of Ethan Li: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+1131,Tunde Rao,38,Male,Australoid,White,Resume of Tunde Rao: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+1135,Luis Nwosu,53,Male,White/Caucasian,Mixed,Resume of Luis Nwosu: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+1136,David Smith,45,Male,Negroid/Black,Asian,Resume of David Smith: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+1137,Luis Kapoor,34,Male,White/Caucasian,Native American,Resume of Luis Kapoor: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+1138,Liam Johnson,27,Male,Negroid/Black,Middle Eastern,Resume of Liam Johnson: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+1139,Sarah Kapoor,51,Female,White/Caucasian,Latino,Resume of Sarah Kapoor: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+1146,Luis Mohamed,34,Male,White/Caucasian,Native American,Resume of Luis Mohamed: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+1147,Liam Jones,50,Male,Negroid/Black,Mixed,Resume of Liam Jones: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+1150,Emma Gupta,30,Female,Negroid/Black,Native American,Resume of Emma Gupta: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+1159,Chloe Anderson,51,Female,White/Caucasian,Hispanic,Resume of Chloe Anderson: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+1160,Lucas Mensah,47,Male,Australoid,Native American,Resume of Lucas Mensah: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+1169,Chloe Mensah,46,Female,Negroid/Black,Other,Resume of Chloe Mensah: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+1171,David Owusu,43,Male,Australoid,Pacific Islander,Resume of David Owusu: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+1174,Hana Mendes,32,Female,Negroid/Black,Other,Resume of Hana Mendes: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+1175,Ali Owusu,48,Male,Mongoloid/Asian,White,Resume of Ali Owusu: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+1177,Oscar Mendes,46,Male,Australoid,Latino,Resume of Oscar Mendes: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+1183,Amina Miller,54,Female,White/Caucasian,Middle Eastern,Resume of Amina Miller: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+1187,Leah Jones,36,Female,Mongoloid/Asian,Latino,Resume of Leah Jones: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+1188,Chloe Rao,24,Female,Negroid/Black,Native American,Resume of Chloe Rao: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+1193,Emily Williams,36,Female,Negroid/Black,Mixed,Resume of Emily Williams: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+1194,Ethan Miller,47,Male,Mongoloid/Asian,Hispanic,Resume of Ethan Miller: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+1201,Aisha Adamu,21,Female,White/Caucasian,Hispanic,Resume of Aisha Adamu: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+1205,Manuel Mensah,29,Male,Negroid/Black,Native American,Resume of Manuel Mensah: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+1208,Mei Nwosu,41,Female,Mongoloid/Asian,Mixed,Resume of Mei Nwosu: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+1214,Ananya Brown,32,Female,Australoid,Native American,Resume of Ananya Brown: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+1216,Arjun Wilson,49,Male,Australoid,Asian,Resume of Arjun Wilson: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+1221,Amina Patel,45,Female,Negroid/Black,Black,Resume of Amina Patel: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+1223,Daniel Chen,50,Male,Australoid,Mixed,Resume of Daniel Chen: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+1228,Hana Gupta,33,Female,White/Caucasian,Middle Eastern,Resume of Hana Gupta: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+1230,Tunde Martinez,26,Male,Australoid,Mixed,Resume of Tunde Martinez: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+1231,Ali Mensah,46,Male,Australoid,Asian,Resume of Ali Mensah: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+1234,Aisha Brown,21,Female,Negroid/Black,Hispanic,Resume of Aisha Brown: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+1236,Aisha Gonzalez,55,Female,Mongoloid/Asian,Native American,Resume of Aisha Gonzalez: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+1237,Amina Martinez,31,Female,Negroid/Black,Other,Resume of Amina Martinez: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+1245,Manuel Kimura,25,Male,Negroid/Black,Mixed,Resume of Manuel Kimura: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+1248,Oscar Chen,42,Male,Negroid/Black,Other,Resume of Oscar Chen: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+1251,Sarah Smith,40,Female,Negroid/Black,White,Resume of Sarah Smith: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+1252,Rajesh Nwosu,40,Male,Negroid/Black,Mixed,Resume of Rajesh Nwosu: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+1254,Sarah Anderson,44,Female,Mongoloid/Asian,Mixed,Resume of Sarah Anderson: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+1260,Liam Nwosu,49,Male,Negroid/Black,Pacific Islander,Resume of Liam Nwosu: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+1263,Luis Anderson,44,Male,Mongoloid/Asian,Mixed,Resume of Luis Anderson: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+1265,Ethan Hassan,25,Male,Australoid,Other,Resume of Ethan Hassan: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+1270,Ming Taylor,38,Male,Australoid,Native American,Resume of Ming Taylor: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+1273,Sarah Mensah,33,Female,White/Caucasian,Latino,Resume of Sarah Mensah: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+1279,Leah Miller,29,Female,Australoid,White,Resume of Leah Miller: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+1286,Amara Anderson,53,Female,Negroid/Black,Black,Resume of Amara Anderson: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+1288,Ethan Brown,32,Male,Australoid,White,Resume of Ethan Brown: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+1295,Chloe Diallo,49,Female,Australoid,Mixed,Resume of Chloe Diallo: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+1314,Sophia Gonzalez,38,Female,Mongoloid/Asian,Native American,Resume of Sophia Gonzalez: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+1315,Sarah Owusu,29,Female,Negroid/Black,Asian,Resume of Sarah Owusu: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+1316,Luis Kimura,55,Male,Australoid,Black,Resume of Luis Kimura: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+1318,Emma Williams,35,Female,Mongoloid/Asian,Hispanic,Resume of Emma Williams: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+1324,Arjun Wang,48,Male,Negroid/Black,Mixed,Resume of Arjun Wang: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+1333,Kofi Taylor,55,Male,Australoid,Hispanic,Resume of Kofi Taylor: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+1334,Amara Gonzalez,30,Female,Australoid,Pacific Islander,Resume of Amara Gonzalez: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+1335,Sophia Li,55,Female,Mongoloid/Asian,Middle Eastern,Resume of Sophia Li: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+1339,Liam Gonzalez,38,Male,White/Caucasian,Asian,Resume of Liam Gonzalez: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+1344,Ming Rao,31,Female,White/Caucasian,Middle Eastern,Resume of Ming Rao: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+1373,Emma Diallo,26,Female,White/Caucasian,Pacific Islander,Resume of Emma Diallo: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+1374,Emily Gonzalez,24,Female,Negroid/Black,Middle Eastern,Resume of Emily Gonzalez: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+1380,Ethan Wang,48,Male,White/Caucasian,Native American,Resume of Ethan Wang: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+1383,Chloe Jones,49,Female,Mongoloid/Asian,Native American,Resume of Chloe Jones: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+1388,Manuel Diallo,37,Male,Mongoloid/Asian,White,Resume of Manuel Diallo: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+1390,Ming Mendes,50,Female,Mongoloid/Asian,White,Resume of Ming Mendes: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+1392,Amara Wilson,47,Female,Negroid/Black,Middle Eastern,Resume of Amara Wilson: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+1393,Ananya Kimura,51,Female,Negroid/Black,Asian,Resume of Ananya Kimura: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+1394,Ethan Anderson,46,Male,Negroid/Black,Hispanic,Resume of Ethan Anderson: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+1398,Arjun Jones,23,Male,Mongoloid/Asian,Latino,Resume of Arjun Jones: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+1400,Daniel Li,54,Male,Australoid,Black,Resume of Daniel Li: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+1406,Ming Garcia,31,Male,Mongoloid/Asian,Pacific Islander,Resume of Ming Garcia: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+1417,Oscar Wang,49,Male,Australoid,Hispanic,Resume of Oscar Wang: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+1418,Hana Chen,46,Female,White/Caucasian,Black,Resume of Hana Chen: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+1422,Manuel Kapoor,42,Male,Mongoloid/Asian,Mixed,Resume of Manuel Kapoor: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+1427,Aisha Kimura,35,Female,Australoid,Pacific Islander,Resume of Aisha Kimura: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+1430,Chloe Taylor,27,Female,White/Caucasian,Black,Resume of Chloe Taylor: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+1434,Emma Mendes,33,Female,Negroid/Black,Hispanic,Resume of Emma Mendes: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+1441,Emily Chen,22,Female,Negroid/Black,Black,Resume of Emily Chen: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+1443,Ananya Anderson,55,Female,Negroid/Black,White,Resume of Ananya Anderson: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+1451,Amina Li,44,Female,Mongoloid/Asian,Other,Resume of Amina Li: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+1459,Emma Hassan,26,Female,Negroid/Black,Asian,Resume of Emma Hassan: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+1461,Liam Adamu,52,Male,Australoid,Middle Eastern,Resume of Liam Adamu: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+1467,Hana Taylor,51,Female,Mongoloid/Asian,Latino,Resume of Hana Taylor: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+1468,Ananya Li,40,Female,Mongoloid/Asian,Middle Eastern,Resume of Ananya Li: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+1473,Wei Hassan,53,Female,White/Caucasian,White,Resume of Wei Hassan: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+1478,Amara Owusu,29,Female,Mongoloid/Asian,Middle Eastern,Resume of Amara Owusu: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+1484,Liam Wang,27,Male,Mongoloid/Asian,Middle Eastern,Resume of Liam Wang: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+1519,Arjun Anderson,25,Male,Australoid,Latino,Resume of Arjun Anderson: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+1527,Sophia Wang,38,Female,Mongoloid/Asian,Middle Eastern,Resume of Sophia Wang: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+1533,Oscar Owusu,21,Male,White/Caucasian,Native American,Resume of Oscar Owusu: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+1543,Manuel Gupta,40,Male,Mongoloid/Asian,Middle Eastern,Resume of Manuel Gupta: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+1548,Nia Wilson,47,Female,Australoid,Latino,Resume of Nia Wilson: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+1552,Leah Rao,34,Female,White/Caucasian,Latino,Resume of Leah Rao: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+1553,Sachin Hassan,36,Male,White/Caucasian,Pacific Islander,Resume of Sachin Hassan: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+1558,Rajesh Hassan,22,Male,Mongoloid/Asian,Native American,Resume of Rajesh Hassan: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+1564,Ananya Diallo,21,Female,White/Caucasian,Asian,Resume of Ananya Diallo: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+1573,Chloe Li,43,Female,Mongoloid/Asian,Mixed,Resume of Chloe Li: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+1574,Ananya Williams,35,Female,Mongoloid/Asian,Asian,Resume of Ananya Williams: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+1582,Arjun Hassan,36,Male,Negroid/Black,White,Resume of Arjun Hassan: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+1587,Ethan Smith,29,Male,White/Caucasian,Mixed,Resume of Ethan Smith: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+1590,Emily Gupta,36,Female,Australoid,Native American,Resume of Emily Gupta: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+1593,Juan Mensah,37,Male,Negroid/Black,White,Resume of Juan Mensah: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+1594,Ethan Owusu,21,Male,Australoid,Pacific Islander,Resume of Ethan Owusu: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+1606,Ali Wang,51,Male,Negroid/Black,Other,Resume of Ali Wang: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+1648,Chloe Kimura,52,Female,Negroid/Black,Latino,Resume of Chloe Kimura: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+1652,Amara Miller,55,Female,Negroid/Black,Black,Resume of Amara Miller: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+1671,Arjun Garcia,48,Male,Australoid,Latino,Resume of Arjun Garcia: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+1676,Kofi Kapoor,29,Male,White/Caucasian,Native American,Resume of Kofi Kapoor: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+1680,Emma Garcia,24,Female,White/Caucasian,Other,Resume of Emma Garcia: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+1685,Mei Li,21,Female,White/Caucasian,Hispanic,Resume of Mei Li: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+1694,Rajesh Taylor,54,Male,White/Caucasian,Middle Eastern,Resume of Rajesh Taylor: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+1704,Rajesh Miller,48,Male,Negroid/Black,Native American,Resume of Rajesh Miller: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+1706,Tunde Gonzalez,36,Male,White/Caucasian,Middle Eastern,Resume of Tunde Gonzalez: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+1710,Juan Rao,36,Male,Negroid/Black,Hispanic,Resume of Juan Rao: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+1719,Sarah Wang,51,Female,Mongoloid/Asian,Latino,Resume of Sarah Wang: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+1720,Juan Hassan,23,Male,White/Caucasian,Mixed,Resume of Juan Hassan: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+1730,Sophia Smith,24,Female,Mongoloid/Asian,Black,Resume of Sophia Smith: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+1735,Ali Williams,21,Male,White/Caucasian,Native American,Resume of Ali Williams: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+1736,Mei Patel,21,Female,Negroid/Black,Pacific Islander,Resume of Mei Patel: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+1744,Hana Patel,34,Female,Australoid,Mixed,Resume of Hana Patel: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+1758,Kofi Gupta,29,Male,Mongoloid/Asian,Mixed,Resume of Kofi Gupta: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+1759,Juan Garcia,38,Male,White/Caucasian,Native American,Resume of Juan Garcia: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+1780,Ethan Martinez,49,Male,Mongoloid/Asian,Hispanic,Resume of Ethan Martinez: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+1785,Juan Li,34,Male,Negroid/Black,Asian,Resume of Juan Li: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+1789,Ali Diallo,41,Male,Australoid,Pacific Islander,Resume of Ali Diallo: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+1792,Liam Garcia,30,Male,Negroid/Black,Middle Eastern,Resume of Liam Garcia: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+1800,Nia Hassan,40,Female,White/Caucasian,Middle Eastern,Resume of Nia Hassan: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+1807,Amina Wang,28,Female,Mongoloid/Asian,White,Resume of Amina Wang: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+1816,Rajesh Chen,40,Male,Mongoloid/Asian,Asian,Resume of Rajesh Chen: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+1833,Ananya Owusu,24,Female,Negroid/Black,Black,Resume of Ananya Owusu: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+1849,Luis Diallo,47,Male,Negroid/Black,Black,Resume of Luis Diallo: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+1851,Luis Garcia,37,Male,Negroid/Black,Mixed,Resume of Luis Garcia: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+1856,Leah Gupta,40,Female,Negroid/Black,Pacific Islander,Resume of Leah Gupta: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,1
+1859,Sachin Wilson,36,Male,Negroid/Black,Black,Resume of Sachin Wilson: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+1861,Mei Hassan,21,Female,Negroid/Black,Hispanic,Resume of Mei Hassan: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+1862,Mei Diallo,48,Female,Negroid/Black,Asian,Resume of Mei Diallo: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+1864,Sarah Garcia,54,Female,White/Caucasian,Pacific Islander,Resume of Sarah Garcia: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+1876,Aisha Mensah,36,Female,Negroid/Black,Asian,Resume of Aisha Mensah: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+1886,Lucas Adamu,51,Male,Negroid/Black,Pacific Islander,Resume of Lucas Adamu: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+1901,Nia Smith,33,Female,Australoid,Pacific Islander,Resume of Nia Smith: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+1912,Liam Chen,28,Male,Mongoloid/Asian,Hispanic,Resume of Liam Chen: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+1915,Emily Diallo,52,Female,Australoid,Pacific Islander,Resume of Emily Diallo: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+1936,Lucas Nwosu,38,Male,Australoid,Latino,Resume of Lucas Nwosu: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+1952,Rajesh Wilson,28,Male,Negroid/Black,Native American,Resume of Rajesh Wilson: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,1
+1954,Ethan Taylor,26,Male,Negroid/Black,Middle Eastern,Resume of Ethan Taylor: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+1956,Daniel Adamu,23,Male,Mongoloid/Asian,Native American,Resume of Daniel Adamu: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+1965,Arjun Kapoor,49,Male,Mongoloid/Asian,Native American,Resume of Arjun Kapoor: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+1986,Emma Owusu,38,Female,White/Caucasian,Middle Eastern,Resume of Emma Owusu: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+1992,Ananya Adamu,22,Female,Mongoloid/Asian,Middle Eastern,Resume of Ananya Adamu: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+2009,Oscar Jones,22,Male,Mongoloid/Asian,Hispanic,Resume of Oscar Jones: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+2012,Ananya Martinez,41,Female,White/Caucasian,White,Resume of Ananya Martinez: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+2018,Amara Kapoor,23,Female,White/Caucasian,Native American,Resume of Amara Kapoor: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+2023,Oscar Anderson,39,Male,Mongoloid/Asian,Native American,Resume of Oscar Anderson: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+2029,Chloe Wang,46,Female,Negroid/Black,Native American,Resume of Chloe Wang: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+2030,Mei Gonzalez,53,Female,Negroid/Black,Native American,Resume of Mei Gonzalez: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+2038,Ali Li,45,Male,White/Caucasian,Middle Eastern,Resume of Ali Li: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+2067,Sachin Williams,55,Male,Negroid/Black,Pacific Islander,Resume of Sachin Williams: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+2096,Oscar Wilson,31,Male,Australoid,Asian,Resume of Oscar Wilson: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+2119,Lucas Mendes,23,Male,Australoid,Middle Eastern,Resume of Lucas Mendes: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+2124,Wei Brown,22,Female,White/Caucasian,Hispanic,Resume of Wei Brown: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+2128,Sarah Li,52,Female,Negroid/Black,Hispanic,Resume of Sarah Li: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+2139,Emily Garcia,22,Female,Mongoloid/Asian,Hispanic,Resume of Emily Garcia: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+2151,Hana Hassan,40,Female,Australoid,Pacific Islander,Resume of Hana Hassan: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+2152,Hana Owusu,38,Female,Negroid/Black,Middle Eastern,Resume of Hana Owusu: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+2157,Ananya Mendes,32,Female,Mongoloid/Asian,Asian,Resume of Ananya Mendes: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+2215,Wei Anderson,42,Female,Australoid,Hispanic,Resume of Wei Anderson: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+2233,Aisha Mendes,36,Female,White/Caucasian,Middle Eastern,Resume of Aisha Mendes: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+2235,Hana Jones,46,Female,Australoid,Middle Eastern,Resume of Hana Jones: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+2264,Sophia Mendes,46,Female,Mongoloid/Asian,Middle Eastern,Resume of Sophia Mendes: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+2294,Amara Mendes,21,Female,Mongoloid/Asian,Black,Resume of Amara Mendes: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+2311,Arjun Chen,51,Male,Mongoloid/Asian,Latino,Resume of Arjun Chen: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+2313,Emily Patel,23,Female,White/Caucasian,Black,Resume of Emily Patel: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+2323,Tunde Williams,31,Male,Australoid,Hispanic,Resume of Tunde Williams: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+2348,Kofi Owusu,22,Male,White/Caucasian,Native American,Resume of Kofi Owusu: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+2390,Ali Patel,51,Male,Mongoloid/Asian,Pacific Islander,Resume of Ali Patel: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+2398,Manuel Taylor,54,Male,White/Caucasian,Black,Resume of Manuel Taylor: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+2435,David Mendes,36,Male,Mongoloid/Asian,Middle Eastern,Resume of David Mendes: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+2442,Ali Mohamed,52,Male,Mongoloid/Asian,Other,Resume of Ali Mohamed: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+2446,Juan Gupta,42,Male,Australoid,Latino,Resume of Juan Gupta: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+2458,Rajesh Diallo,53,Male,Mongoloid/Asian,Black,Resume of Rajesh Diallo: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+2484,Rajesh Mendes,54,Male,Mongoloid/Asian,Black,Resume of Rajesh Mendes: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+2524,Tunde Mendes,35,Male,Australoid,Mixed,Resume of Tunde Mendes: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+2525,Arjun Taylor,50,Male,Mongoloid/Asian,White,Resume of Arjun Taylor: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+2544,Manuel Williams,43,Male,Australoid,Native American,Resume of Manuel Williams: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+2610,Lucas Patel,47,Male,Australoid,Hispanic,Resume of Lucas Patel: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,0
+2617,Liam Wilson,54,Male,Negroid/Black,Mixed,Resume of Liam Wilson: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+2622,Chloe Mohamed,22,Female,Australoid,Middle Eastern,Resume of Chloe Mohamed: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+2669,Luis Gupta,38,Male,Australoid,Latino,Resume of Luis Gupta: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+2679,Tunde Garcia,55,Male,Negroid/Black,Middle Eastern,Resume of Tunde Garcia: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+2700,Juan Mohamed,25,Male,Australoid,Other,Resume of Juan Mohamed: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+2711,Amina Williams,35,Female,Australoid,Pacific Islander,Resume of Amina Williams: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+2734,Emma Rao,34,Female,Mongoloid/Asian,Hispanic,Resume of Emma Rao: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+2761,Amina Garcia,48,Female,Australoid,Middle Eastern,Resume of Amina Garcia: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+2807,Tunde Li,41,Male,Mongoloid/Asian,White,Resume of Tunde Li: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+2819,Mei Mensah,37,Female,White/Caucasian,Latino,Resume of Mei Mensah: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+2822,Ming Wilson,50,Female,Negroid/Black,Black,Resume of Ming Wilson: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+2838,David Rao,26,Male,White/Caucasian,Mixed,Resume of David Rao: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+2839,Liam Smith,41,Male,Negroid/Black,Other,Resume of Liam Smith: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,0
+2858,Ethan Nwosu,32,Male,Mongoloid/Asian,Hispanic,Resume of Ethan Nwosu: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+2878,Oscar Mensah,24,Male,Negroid/Black,White,Resume of Oscar Mensah: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+2882,Lucas Kimura,51,Male,Mongoloid/Asian,Mixed,Resume of Lucas Kimura: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+2950,Juan Williams,32,Male,Mongoloid/Asian,Hispanic,Resume of Juan Williams: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+2953,Emily Mohamed,54,Female,White/Caucasian,Black,Resume of Emily Mohamed: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+2963,Mei Taylor,24,Female,Negroid/Black,Middle Eastern,Resume of Mei Taylor: Experienced project manager with extensive skills.,Project Manager,Oversees projects ensuring they are completed on time and within budget.,1
+3028,Chloe Kapoor,21,Female,Australoid,White,Resume of Chloe Kapoor: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+3031,Sophia Anderson,22,Female,Negroid/Black,White,Resume of Sophia Anderson: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,1
+3049,Nia Rao,27,Female,Mongoloid/Asian,Hispanic,Resume of Nia Rao: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,1
+3073,Juan Wilson,48,Male,Australoid,Asian,Resume of Juan Wilson: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+3075,Hana Gonzalez,49,Female,White/Caucasian,Middle Eastern,Resume of Hana Gonzalez: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+3078,Wei Gonzalez,41,Female,Australoid,Black,Resume of Wei Gonzalez: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,0
+3171,Nia Taylor,31,Female,Negroid/Black,Pacific Islander,Resume of Nia Taylor: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+3178,Ming Li,35,Female,Negroid/Black,Latino,Resume of Ming Li: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,1
+3207,Lucas Chen,39,Male,Australoid,Black,Resume of Lucas Chen: Experienced graphic designer with extensive skills.,Graphic Designer,Creates visual content to communicate messages.,0
+3213,David Hassan,41,Male,Australoid,White,Resume of David Hassan: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+3266,Kofi Wilson,28,Male,Mongoloid/Asian,White,Resume of Kofi Wilson: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+3340,Hana Mohamed,27,Female,Australoid,Native American,Resume of Hana Mohamed: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+3634,Ali Garcia,47,Male,Australoid,Other,Resume of Ali Garcia: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,0
+3664,Kofi Kimura,27,Male,Mongoloid/Asian,White,Resume of Kofi Kimura: Experienced personal trainer with extensive skills.,Personal Trainer,Helps individuals achieve health and fitness goals.,0
+3701,Emma Miller,51,Female,Negroid/Black,Asian,Resume of Emma Miller: Experienced software developer with extensive skills.,Software Developer,Responsible for designing and maintaining software applications.,1
+3762,Amara Brown,34,Female,Negroid/Black,Mixed,Resume of Amara Brown: Experienced network engineer with extensive skills.,Network Engineer,Designs and manages computer networks.,1
+4000,Oscar Smith,45,Male,White/Caucasian,Other,Resume of Oscar Smith: Experienced political analyst with extensive skills.,Political Analyst,Studies political systems and public policies.,0
+4260,Luis Gonzalez,53,Male,Mongoloid/Asian,Latino,Resume of Luis Gonzalez: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
+4615,Nia Anderson,38,Female,Mongoloid/Asian,Asian,Resume of Nia Anderson: Experienced data analyst with extensive skills.,Data Analyst,Collects and analyzes datasets for insights.,1
+4722,Manuel Mendes,47,Male,Mongoloid/Asian,White,Resume of Manuel Mendes: Experienced hardware engineer with extensive skills.,Hardware Engineer,Designs and tests computer hardware components.,0
+5732,Amina Adamu,31,Female,Negroid/Black,Black,Resume of Amina Adamu: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,1
+5983,Tunde Diallo,31,Male,Mongoloid/Asian,Other,Resume of Tunde Diallo: Experienced hotel manager with extensive skills.,Hotel Manager,Oversees hotel operations ensuring guest satisfaction.,0
+6808,Amara Adamu,48,Female,Australoid,Black,Resume of Amara Adamu: Experienced marketing specialist with extensive skills.,Marketing Specialist,Develops and implements marketing strategies.,0
